@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моя Биография</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      transition: background 0.5s ease, color 0.5s ease;
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .dark-theme {
+      background: url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #e0e0e0;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    .background-text {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 10vw;
+      color: rgba(255, 255, 255, 0.07);
+      user-select: none;
+      white-space: nowrap;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 100px auto;
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .toggle-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      background-color: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .toggle-btn:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="background-text">МОЙ ПУТЬ</div>
+
+  <div class="container">
+    <h1>Привет, друзья!</h1>
+    <p>
+Меня зовут Амир, и я уже более 6 лет занимаюсь боксом. Этот путь начался для меня с простого интереса и перерос в настоящее увлечение, которое закалило не только моё тело, но и характер. Бокс научил меня дисциплине, выносливости, уважению и силе духа. Я прошёл через множество тренировок, соревнований, побед и поражений — и каждая из них сделала меня сильнее, как спортсмена и как человека.
+    </p>
+    <p>
+ Сейчас я учусь на третьем курсе по направлению веб-дизайна. Мне интересно создавать красивые и удобные интерфейсы, оживлять идеи в виде сайтов и приложений. Мир IT не менее увлекателен, чем ринг — в обоих случаях нужно уметь принимать вызовы, бороться с трудностями и добиваться результата. Я вижу в веб-разработке не только карьеру, но и мощный инструмент самореализации.
+    </p>
+    <p>
+ Мои мечты амбициозны: я хочу стать либо успешным программистом, создающим крутые продукты, либо тренером по боксу, чтобы передавать свой опыт и вдохновлять других. Возможно, судьба заведёт меня в профессиональный спорт — и тогда я с головой уйду в профессиональный бокс. Для меня важно, чтобы дело, которым я занимаюсь, приносило не только доход, но и смысл, рост и радость.Я верю, что человек может быть многогранным: сочетать интеллект и физическую силу, креатив и дисциплину, технологии и спорт. Моя жизнь — это баланс между тренировками и кодом, между ударами и строками CSS. Я работаю над собой ежедневно, ведь только так можно стать тем, кем хочешь быть.На этом сайте я делюсь своими достижениями, мыслями и ссылками на соцсети, где можно узнать обо мне больше. Буду рад новым знакомствам, предложениям, партнёрству или просто интересным людям, которые, как и я, не боятся идти своим путём.
+    </p>
+    <p><strong></strong> <em>«Любой конец — это начало чего-то нового»</em></p>
+
+    <button class="toggle-btn" onclick="toggleTheme()">Переключить тему</button>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-theme');
+    }
+  </script>
+</body>
+</html>
+
+
+
+
